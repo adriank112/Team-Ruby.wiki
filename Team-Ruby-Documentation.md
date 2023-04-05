@@ -45,8 +45,7 @@ Role(s): Developer, Documentation <br>
 * Nikosi<br>
 Student ID: 816027711 <br>
 Role(s): Developer<br>
-
-** Community Page and related sub-pages
+* * Community Page and related sub-pages
 
 ***
 
