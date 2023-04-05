@@ -37,15 +37,17 @@ Team Members:
 * Kheeron<br>
 Student ID: 816025975 <br>
 Role(s): Developer, Documentation <br>
+Lead Editor of the Team Page
 
 * Adrian<br>
 Student ID: 816020488<br>
 Role(s): Developer, Documentation <br>
+Lead Editor of the Event Page
 
 * Nikosi<br>
 Student ID: 816027711 <br>
 Role(s): Developer<br>
-  * Community Page and related sub-pages
+Lead Editor of the Community Page
 
 ***
 
