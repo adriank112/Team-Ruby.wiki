@@ -148,6 +148,8 @@ functions.php<br>
 page-team.php<br>
 page-event.php<br>
 community-page.php<br>
+new-post.php<br>
+blog_post.php<br>
 single.php<br>
 single-team.php<br>
 single-member.php<br>
