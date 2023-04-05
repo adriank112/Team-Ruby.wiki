@@ -33,19 +33,18 @@ In this parent theme folder is where most of our customizations went, despite th
 ## Project Team Description 
 
 Team Members: 
-* Kheeron 
 
-Student ID: 816025975
-Role(s): Developer, Documentation 
+* Kheeron<br>
+Student ID: 816025975 <br>
+Role(s): Developer, Documentation <br>
 
-* Nikosi, 
-Student ID: 816027711
-Role(s): Developer
+* Adrian<br>
+Student ID: 816020488<br>
+Role(s): Developer, Documentation <br>
 
-* Adrian 
-Student ID: 816020488
-Role(s): Developer, Documentation 
-
+* Nikosi<br>
+Student ID: 816027711 <br>
+Role(s): Developer<br>
 
 ***
 
