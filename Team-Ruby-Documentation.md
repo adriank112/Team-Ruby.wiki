@@ -80,6 +80,10 @@ This website is built to facilitate our esports team's effort in becoming the be
 - - -Past Meet Ups
 
 **Community**
+- -Post View
+- -Archive
+- - -Archive: Category
+- - -Archive: Author
 <br>
 
 **Content Type**:<br>
