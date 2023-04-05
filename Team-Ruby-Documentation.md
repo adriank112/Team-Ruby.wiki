@@ -49,6 +49,8 @@ Student ID: 816027711 <br>
 Role(s): Developer<br>
 Lead Editor of the Community Page
 
+Collaboration by members on user creation, custom post types, custom fields, breadcrumbs, pagination, curation and deployment.
+
 ***
 
 ## Website Goals 
