@@ -59,18 +59,19 @@ This website is built to facilitate our esports team's effort in becoming the be
 
 ## Content Structure 
 Site Map:
--Team Ruby (Home Page)
 
-* Team
-- -Rocket League
-- -Valorant
-- - -Corey Nigra
-- - -Johann Hernandez
-- -League of Legends
-- - -Peng Yiliang
-- - -Søren Bjerg
+**Team Ruby**
 
--Event
+**Team**
+- Rocket League
+- Valorant
+- - Corey Nigra
+- - Johann Hernandez
+- League of Legends
+- - Peng Yiliang
+- - Søren Bjerg
+
+**Event**
 - -Upcoming Events
 - - -Upcoming Tournaments
 - - -Upcoming Meet Ups
@@ -78,7 +79,7 @@ Site Map:
 - - -Past Tournaments
 - - -Past Meet Ups
 
--Community
+**Community**
 ***
 
 ## Website Design
