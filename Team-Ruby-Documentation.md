@@ -143,15 +143,16 @@ User Roles:
 * Administrator
 
 Files We Edited:<br>
-functions.php
-page-team.php
-page-event.php
-community-page.php
-single.php
-single-team.php
-single-member.php
-header.php
-page.php
-style.css
 
+functions.php<br>
+page-team.php<br>
+page-event.php<br>
+community-page.php<br>
+single.php<br>
+single-team.php<br>
+single-member.php<br>
+header.php<br>
+page.php<br>
+style.css<br>
+<br>
 All files in mu-plugins folder.
