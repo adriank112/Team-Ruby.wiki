@@ -62,3 +62,9 @@ Role(s): Developer, Documentation
 ***
 
 ## Functionality
+
+User Roles:
+* Subscriber
+* Members
+* Team Editors
+* Administrator
