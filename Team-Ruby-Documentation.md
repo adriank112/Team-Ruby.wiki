@@ -96,9 +96,7 @@ Infographics<br>
 **Page Templates**:<br>
 
 Blog Archive Page<br>
-Blog Post Page<br>
 Fill Width<br>
-News Post<br>
 Team Page<br>
 Events Page<br>
 Community Page<br>
