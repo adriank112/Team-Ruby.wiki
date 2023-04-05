@@ -80,6 +80,25 @@ Site Map:
 - - -Past Meet Ups
 
 **Community**
+<br>
+
+Content Type:
+
+Blog Posts
+Timelines
+Infographics
+<br>
+
+Page Templates:
+
+Blog Archive Page
+Blog Post Page
+Fill Width
+News Post
+Team Page
+Events Page
+Community Page
+
 ***
 
 ## Website Design
