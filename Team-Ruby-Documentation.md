@@ -58,7 +58,7 @@ This website is built to facilitate our esports team's effort in becoming the be
 ***
 
 ## Content Structure 
-Site Map:
+**Site Map**:<br>
 
 **Team Ruby**
 
@@ -82,22 +82,22 @@ Site Map:
 **Community**
 <br>
 
-Content Type:
+**Content Type**:<br>
 
-Blog Posts
-Timelines
-Infographics
+Blog Posts<br>
+Timelines<br>
+Infographics<br>
 <br>
 
-Page Templates:
+**Page Templates**:<br>
 
-Blog Archive Page
-Blog Post Page
-Fill Width
-News Post
-Team Page
-Events Page
-Community Page
+Blog Archive Page<br>
+Blog Post Page<br>
+Fill Width<br>
+News Post<br>
+Team Page<br>
+Events Page<br>
+Community Page<br>
 
 ***
 
