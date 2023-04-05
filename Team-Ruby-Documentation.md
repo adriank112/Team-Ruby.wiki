@@ -137,20 +137,26 @@ Each post made to the Custom Post Type (Community Blog Post), can be assigned 1 
 Another, sub-query utilized is for the custom archive page generated when clicking either the Section Title or the user a post was made by in the preview on the community page. This query simply retrieve all the posts as it relates to which link was clicked with no other special filtering in place.
 
 <br>
+<br>
 Event Page (Template & Query) <br>
+<br>
+<br>
 A custom template was used for the Event page and its related child and grandchildren pages, it can be found at “wp-content/themes/ecocoded/page-templates/page-events.php”, it is features a custom query to get Events and display them in a fashion that is styled to look like a timeline (one of our mentioned digital content types). 
-
+<br>
+<br>
 The query also gets the custom fields created using Advanced Custom Fields, and displays them in the “timeline item”. That is, the query retrieves the event_type and the event_date in the format 'F j, Y h:i A', which represents the month, day, year, hour, minute and time of day, for example, March 5, 2023 12:00 AM.
+<br>
+<br>
 Finally, the page makes use of variables, a block of if statements and the get_the_ID(); function to determine the current page and set the variables for the event_date and event_type accordingly, for example, for the “Upcoming Tournaments” page, the get_the_ID(); is used to check the id of the page and set the variables accordingly so only dates greater than today and tournament event types are returned on the page. 
 
 <br>
-
+<br>
 User Roles:
 * Subscriber
 * Members
 * Team Editors
 * Administrator
-
+<br><br>
 Files We Edited:<br>
 
 functions.php<br>
