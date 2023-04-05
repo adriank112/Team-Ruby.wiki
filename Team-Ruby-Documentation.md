@@ -121,6 +121,9 @@ The reasoning for choosing to build an esports site is that we are quite familia
 
 ## Functionality
 
+Team Page Query<br>
+This query checks to see if a custom post type has a thumb nail, if it does get the URL of the thumbnail image and store the results in a variable. The parameter 'large' is also specified in the function to get the URL so that the thumbnail isn't blurry. 
+
 User Roles:
 * Subscriber
 * Members
