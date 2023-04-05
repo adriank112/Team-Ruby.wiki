@@ -110,15 +110,13 @@ This Esport X Gaming theme is a child theme of:
 
 [EcoCoded](https://wordpress.org/themes/ecocoded/)
 
-Popularity:
+Popularity:<br>
 Esports sites have been rising in attention lately since people view these sites to see game results after placing bets or to simply view the live stream of the tournaments. Purchasing merch to support their favorite team is also a common trend.
 Team Ruby's site however does not have any statistics to report since the site is fairly new.<br>
 
 URL Link: https://team-ruby.000webhostapp.com/ 
 
-
-
- 
+The reasoning for choosing to build an esports site is that we are quite familiar with the content provided by esports site. As casual gamers we were exposed to big esports teams from games such as League of Legends, Valorant and CSGO. The streaming platform Twitch also made it possible to see these teams compete live in tournaments. Visiting the respective team's website was a way to stay connected and view game results. 
 ***
 
 ## Functionality
