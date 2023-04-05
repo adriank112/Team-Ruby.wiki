@@ -124,7 +124,10 @@ The reasoning for choosing to build an esports site is that we are quite familia
 ## Functionality
 
 Team Page Query<br>
-This query checks to see if a custom post type has a thumb nail, if it does get the URL of the thumbnail image and store the results in a variable. The parameter 'large' is also specified in the function to get the URL so that the thumbnail isn't blurry. 
+This query checks to see if a custom post type has a thumb nail, if it does get the URL of the thumbnail image and store the results in a variable. The parameter 'large' is also specified in the function to get the URL so that the thumbnail isn't blurry.<br>
+
+Team Page Query 2<br>
+This query is in single-team.php which checks to see if a custom post type has data. If there is data then it gets the data and output it under the Recommend Posts heading. The title of the posts is display and the URL to the individual posts are placed in the title.
 
 
 Community Page Queries<br>
