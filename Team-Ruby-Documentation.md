@@ -54,12 +54,31 @@ Collaboration by members on user creation, custom post types, custom fields and 
 ***
 
 ## Website Goals 
-(intended audience, purpose of website)
 This website is built to facilitate our esports team's effort in becoming the best in the world and provide a hub where our fans can keep track of our activities and interact with each other. Team members can also view their stats and progress throughout the season.  
 ***
 
 ## Content Structure 
+Site Map:
+-Team Ruby (Home Page)
 
+* Team
+- -Rocket League
+- -Valorant
+- - -Corey Nigra
+- - -Johann Hernandez
+- -League of Legends
+- - -Peng Yiliang
+- - -Søren Bjerg
+
+-Event
+- -Upcoming Events
+- - -Upcoming Tournaments
+- - -Upcoming Meet Ups
+- -Past Events
+- - -Past Tournaments
+- - -Past Meet Ups
+
+-Community
 ***
 
 ## Website Design
