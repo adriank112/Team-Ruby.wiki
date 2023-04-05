@@ -22,9 +22,30 @@ For our team website, we utilized the following theme:
 
 [Esport X Gaming ](https://wordpress.org/themes/esport-x-gaming/)
 
+This Esport X Gaming theme is a child theme of:
+
+[EcoCoded](https://wordpress.org/themes/ecocoded/)
+
+In this parent theme folder is where most of our customizations went, despite the Parent-Child relationship between the themes, we chose this theme as the "gaming" aesthetic fit the image we had in mind for our website.
+
 ***
 
 ## Project Team Description 
+
+Team Members: 
+* Kheeron 
+
+Student ID: 816025975
+Role(s): Developer, Documentation 
+
+* Nikosi, 
+Student ID: 816027711
+Role(s): Developer
+
+* Adrian 
+Student ID: 816020488
+Role(s): Developer, Documentation 
+
 
 ***
 
