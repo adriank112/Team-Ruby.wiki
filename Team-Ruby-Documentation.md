@@ -141,3 +141,17 @@ User Roles:
 * Members
 * Team Editors
 * Administrator
+
+Files We Edited:<br>
+functions.php
+page-team.php
+page-event.php
+community-page.php
+single.php
+single-team.php
+single-member.php
+header.php
+page.php
+style.css
+
+All files in mu-plugins folder.
