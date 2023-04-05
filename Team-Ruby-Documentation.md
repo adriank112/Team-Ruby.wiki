@@ -124,6 +124,16 @@ The reasoning for choosing to build an esports site is that we are quite familia
 Team Page Query<br>
 This query checks to see if a custom post type has a thumb nail, if it does get the URL of the thumbnail image and store the results in a variable. The parameter 'large' is also specified in the function to get the URL so that the thumbnail isn't blurry. 
 
+
+Community Page Queries<br>
+Each post made to the Custom Post Type (Community Blog Post), can be assigned 1 of 2 categories: News Post and Community Post. As a result there are 2 separate types, but similarly structured, queries present on this page and its related pages. These queries are:
+* News Query
+  * This query retrieves all the posts assigned to the category 'News Post'. This category is primarily used for News Posts which are formal and official statements made by our organization.
+* Blog Post Query
+  * This query retrieves all the posts assigned to the category 'Category Post'. This category is for our members to casually create posts on interested topics, as well as interact with the community.
+<br>
+Another, sub-query utilized is for the custom archive page generated when clicking either the Section Title or the user a post was made by in the preview on the community page. This query simply retrieve all the posts as it relates to which link was clicked with no other special filtering in place.
+
 User Roles:
 * Subscriber
 * Members
